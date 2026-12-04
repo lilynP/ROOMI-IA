@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: agente-roomi
+    name: roomiia
     runtime: python
     plan: free
     buildCommand: pip install -r requirements.txt
@@ -12,10 +12,11 @@ services:
       - key: PROVEEDOR
         value: gemini
       - key: MODELO
-        value: gemini-2.0-flash
+        value: gemini-3.5-flash-lite
       - key: GOOGLE_GENAI_USE_VERTEXAI
         value: "FALSE"
       - key: GEMINI_API_KEY
         sync: false
       - key: APP_PASSWORD
         sync: false
+
